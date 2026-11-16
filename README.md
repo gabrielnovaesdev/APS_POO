@@ -1,42 +1,67 @@
-📚 APS_POO
+<div align="center">
 
-Projeto acadêmico desenvolvido no contexto da disciplina de Programação Orientada a Objetos (POO), com foco na aplicação prática dos conceitos fundamentais da orientação a objetos em um ambiente colaborativo.
+<img src=".github/assets/banner.svg" alt="APS_POO: carrinho de compras em Java, Programação Orientada a Objetos" width="100%">
 
-Este repositório representa o desenvolvimento de uma solução em grupo, simulando um fluxo de trabalho próximo ao mercado de software, com divisão de responsabilidades, integração de código e versionamento utilizando Git e GitHub.
+<br>
 
-🎯 Objetivo
+<img src="https://img.shields.io/badge/Java-21-f89820?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=101820" alt="Java 21">
+<img src="https://img.shields.io/badge/Maven-build-5382a1?style=for-the-badge&logo=apachemaven&logoColor=white&labelColor=101820" alt="Maven">
+<img src="https://img.shields.io/badge/POO-acad%C3%AAmico-c5d3df?style=for-the-badge&labelColor=101820" alt="Projeto acadêmico de POO">
 
-Aplicar conceitos teóricos da Programação Orientada a Objetos em um projeto prático, reforçando também habilidades de colaboração em equipe, organização de código e boas práticas de desenvolvimento.
+</div>
 
-🧠 Conceitos Aplicados
+<br>
 
-O sistema foi estruturado com base nos principais pilares da POO:
+## ◆ Sobre
 
-Encapsulamento: proteção e controle de acesso aos dados;
-Abstração: modelagem de entidades do sistema;
-Herança: reutilização e extensão de comportamentos;
-Polimorfismo: flexibilidade na implementação de métodos.
-👥 Desenvolvimento em Equipe
+Atividade avaliativa da disciplina de **Programação Orientada a Objetos**, feita **em grupo** durante a graduação em Análise e Desenvolvimento de Sistemas. É um **carrinho de compras no terminal**: dá para adicionar e remover produtos, listar o que está no carrinho e calcular o total.
 
-O projeto foi desenvolvido em colaboração com outros alunos, promovendo práticas de desenvolvimento cooperativo, como:
+## ◆ Como funciona
 
-Divisão de tarefas entre membros;
-Integração de partes do sistema;
-Uso de versionamento com Git;
-Organização conjunta da estrutura do projeto.
-⚙️ Tecnologias e Ferramentas
-Linguagem de Programação Orientada a Objetos (conforme implementação do projeto)
-Git & GitHub para controle de versão
-IDEs de desenvolvimento utilizadas pela equipe
-🚀 Resultados e Aprendizados
+```text
+Escolha uma opção:
+1. Adicionar produto ao carrinho
+2. Remover produto do carrinho
+3. Listar produtos no carrinho
+4. Calcular total do carrinho
+5. Sair
+```
 
-Este projeto contribuiu para o fortalecimento de competências técnicas e comportamentais, incluindo:
+## ◆ Classes
 
-Aplicação prática de POO em um sistema funcional;
-Experiência em desenvolvimento colaborativo;
-Uso de ferramentas de versionamento em equipe;
-Organização e estruturação de projetos acadêmicos;
-Consolidação de boas práticas de programação.
-📌 Contexto Acadêmico
+| Classe | Papel | Conceito de POO |
+| --- | --- | --- |
+| `Produto` | Guarda nome, quantidade e valor unitário | **Encapsulamento:** atributos privados com `get` e `set` |
+| `CarrinhoDeCompras` | Mantém a lista de produtos e calcula o total | **Composição:** um carrinho tem vários produtos |
+| `Main` | Menu de console que conversa com o usuário | Uso dos objetos acima |
 
-Projeto desenvolvido como atividade avaliativa da disciplina de Programação Orientada a Objetos.
+## ◆ Rodando
+
+Requer **Java 21** e **Maven**.
+
+```bash
+mvn compile
+mvn exec:java -Dexec.mainClass="com.mycompany.aps.poo.Main"
+```
+
+Ou abra o projeto em uma IDE (NetBeans, IntelliJ ou VS Code) e execute a classe `Main`.
+
+## ◆ Estrutura
+
+```text
+├── pom.xml
+└── src/main/java/com/mycompany/aps/poo/
+    ├── Main.java
+    ├── Produto.java
+    └── CarrinhoDeCompras.java
+```
+
+## ◆ O que o grupo praticou
+
+- Aplicar POO em um sistema que funciona de ponta a ponta
+- Dividir tarefas e integrar o código de várias pessoas
+- Versionar o projeto com Git e GitHub
+
+<br>
+
+<div align="center"><sub>Projeto acadêmico em grupo</sub></div>
