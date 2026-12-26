@@ -1,12 +1,22 @@
 <div align="center">
 
-<img src=".github/assets/banner.svg" alt="APS_POO: carrinho de compras em Java, Programação Orientada a Objetos" width="100%">
+<img src=".github/readme/banner.svg" alt="APS POO: carrinho de compras em Java" width="100%">
 
 <br>
 
-<img src="https://img.shields.io/badge/Java-21-f89820?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=101820" alt="Java 21">
-<img src="https://img.shields.io/badge/Maven-build-5382a1?style=for-the-badge&logo=apachemaven&logoColor=white&labelColor=101820" alt="Maven">
-<img src="https://img.shields.io/badge/POO-acad%C3%AAmico-c5d3df?style=for-the-badge&labelColor=101820" alt="Projeto acadêmico de POO">
+<p>Carrinho de compras no terminal, feito em grupo para a disciplina de <b>Programação Orientada a Objetos</b>.</p>
+
+<img src="https://img.shields.io/badge/Java-21-1a1a1c?style=for-the-badge&labelColor=0b0b0c&logo=openjdk&logoColor=f89820" alt="Java 21">
+<img src="https://img.shields.io/badge/Maven-1a1a1c?style=for-the-badge&logo=apachemaven&logoColor=f89820" alt="Maven">
+<img src="https://img.shields.io/badge/POO-1a1a1c?style=for-the-badge" alt="POO">
+
+<br>
+
+<sub>
+
+**[Sobre](#-sobre)** &nbsp;·&nbsp; **[Como funciona](#-como-funciona)** &nbsp;·&nbsp; **[Classes](#-classes)** &nbsp;·&nbsp; **[Rodando localmente](#-rodando-localmente)** &nbsp;·&nbsp; **[Estrutura](#-estrutura)** &nbsp;·&nbsp; **[O que o grupo praticou](#-o-que-o-grupo-praticou)**
+
+</sub>
 
 </div>
 
@@ -35,13 +45,13 @@ Escolha uma opção:
 | `CarrinhoDeCompras` | Mantém a lista de produtos e calcula o total | **Composição:** um carrinho tem vários produtos |
 | `Main` | Menu de console que conversa com o usuário | Uso dos objetos acima |
 
-## ◆ Rodando
+## ◆ Rodando localmente
 
 Requer **Java 21** e **Maven**.
 
 ```bash
 mvn compile
-mvn exec:java -Dexec.mainClass="com.mycompany.aps.poo.Main"
+mvn exec:java
 ```
 
 Ou abra o projeto em uma IDE (NetBeans, IntelliJ ou VS Code) e execute a classe `Main`.
@@ -62,6 +72,15 @@ Ou abra o projeto em uma IDE (NetBeans, IntelliJ ou VS Code) e execute a classe 
 - Dividir tarefas e integrar o código de várias pessoas
 - Versionar o projeto com Git e GitHub
 
+
+<sub>Projeto acadêmico feito em grupo.</sub>
+
 <br>
 
-<div align="center"><sub>Projeto acadêmico em grupo</sub></div>
+---
+
+<div align="center">
+
+<sub>Feito por <a href="https://github.com/gabrielnovaesdev"><b>Gabriel Novaes</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/gabrielnovaesdev">LinkedIn</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/gb__novaes/">Instagram</a> &nbsp;·&nbsp; <a href="https://gabrielnovaesdev.vercel.app/">Portfólio</a></sub>
+
+</div>
